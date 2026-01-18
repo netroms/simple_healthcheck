@@ -8,6 +8,11 @@
 *.so
 *.dylib
 
+# Health check binaries
+healthcheck
+healthcheck-amd64
+healthcheck-arm64
+
 # Test binary, built with `go test -c`
 *.test
 
